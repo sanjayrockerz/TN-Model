@@ -1,4 +1,4 @@
-import tvkConfigData from '../../../models/tvk_consolidated/tvk_config.json';
+import tvkConfigData from '../data/tvk_config.json';
 import { validateTally } from '../utils/dataIntegrity';
 
 let cachedConfig: any = null;

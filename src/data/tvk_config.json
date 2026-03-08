@@ -1,0 +1,22 @@
+{
+  "tvk_official": {
+    "partyId": "tvk",
+    "name": "Tamilaga Vettri Kazhagam",
+    "leader": "Thalapathy Vijay",
+    "alliance": "Solo",
+    "flag": "tvk-flag-maroon-yellow.png",
+    "color": "#FF6B35",
+    "predictions": {
+      "seats": 47,
+      "voteShare": 20.1,
+      "seatShare": 20.1,
+      "confidence": 0.82,
+      "tallyCheck": "47/234 = 20.1%"
+    },
+    "demographics": {
+      "youthAppeal": 68,
+      "urbanSwing": 14.2,
+      "cinemaFans": 82
+    }
+  }
+}
