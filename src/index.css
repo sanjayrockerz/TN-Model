@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100 min-h-screen font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-gradient-to-br from-white/10 to-slate-800/50 backdrop-blur-xl shadow-2xl border border-white/20 rounded-3xl overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .flag-img {
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3));
+  object-fit: contain;
+}
+
+.flag-img:hover {
+  transform: rotate(0deg) scale(1.1) !important;
+  z-index: 10;
+}
+}
